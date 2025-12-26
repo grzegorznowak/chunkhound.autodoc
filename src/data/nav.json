@@ -1,0 +1,44 @@
+{
+  "groups": [
+    {
+      "title": "Indexing, Parsing, and Discovery",
+      "slugs": [
+        "01-indexing-coordinator-batch-pipeline",
+        "11-file-discovery-ignore-engine",
+        "06-universal-parser-cast-algorithm",
+        "07-language-mappings-concept-extraction",
+        "13-chunk-cache-deduplication",
+        "08-realtime-indexing-service"
+      ]
+    },
+    {
+      "title": "Storage and Embeddings",
+      "slugs": [
+        "02-database-providers-duckdb-lancedb",
+        "03-embedding-service-batch-utilities"
+      ]
+    },
+    {
+      "title": "Search and Research",
+      "slugs": [
+        "04-search-service-single-hop-vs-multi-hop",
+        "05-deep-research-service"
+      ]
+    },
+    {
+      "title": "Configuration, CLI, and Integrations",
+      "slugs": [
+        "10-configuration-system-settings-sources",
+        "12-cli-commands-setup-wizard",
+        "14-provider-registry-llm-manager",
+        "09-mcp-server-tool-registry"
+      ]
+    },
+    {
+      "title": "Testing and Reliability",
+      "slugs": [
+        "15-testing-strategy-fixtures"
+      ]
+    }
+  ]
+}
